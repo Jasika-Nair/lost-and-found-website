@@ -1,0 +1,5 @@
+import ItemCard from './ItemCard.jsx';
+
+export default function ItemGrid({ items }) {
+  return <div className="item-grid">{items.map((item) => <ItemCard key={item._id} item={item} />)}</div>;
+}
